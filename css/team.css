@@ -1,0 +1,72 @@
+/* ============================================================= */
+/* TEAM                                                          */
+/* ============================================================= */
+
+.team {
+  background-color: var(--lavender);
+}
+
+.team__list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 72px;
+}
+
+.team__card {
+  width: 264px;
+  background-color: var(--white);
+  border-radius: 0 0 4px 4px;
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+}
+
+.team__photo {
+  width: 100%;
+  height: auto;
+}
+
+.team__body {
+  padding: 32px 16px;
+  text-align: center;
+}
+
+.team__name {
+  margin-bottom: 8px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: var(--navy);
+}
+
+.team__role {
+  margin-bottom: 8px;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--slate);
+}
+
+.team .socials {
+  justify-content: center;
+}
+
+/* ---------------- Tablet ---------------- */
+@media (min-width: 768px) {
+  .team__list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 24px;
+    row-gap: 64px;
+  }
+}
+
+/* ---------------- Desktop ---------------- */
+@media (min-width: 1158px) {
+  .team__list {
+    flex-wrap: nowrap;
+    gap: 24px;
+  }
+}

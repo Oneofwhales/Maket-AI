@@ -1,0 +1,110 @@
+/* ============================================================= */
+/* PORTFOLIO                                                     */
+/* ============================================================= */
+
+.portfolio__list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+.portfolio__item {
+  width: 100%;
+  max-width: 396px;
+}
+
+/* Whole card is a link so hover + keyboard focus reveal the overlay */
+.portfolio__link {
+  display: block;
+  transition: box-shadow var(--transition);
+}
+
+.portfolio__link:hover,
+.portfolio__link:focus-visible {
+  box-shadow: var(--card-shadow);
+}
+
+/* Image wrapper keeps a constant ratio and clips the sliding overlay */
+.portfolio__thumb {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 356 / 300;
+}
+
+.portfolio__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Text that slides up out of the image on hover (overflow effect) */
+.portfolio__overlay {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  padding: 40px 32px;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--cloud);
+  background-color: var(--iris);
+  overflow: auto;
+  transform: translateY(100%);
+  transition: transform var(--transition);
+}
+
+.portfolio__link:hover .portfolio__overlay,
+.portfolio__link:focus-visible .portfolio__overlay {
+  transform: translateY(0);
+}
+
+/* Caption below the image */
+.portfolio__caption {
+  padding: 32px 16px;
+  border: 1px solid var(--cornflower);
+  border-top: none;
+}
+
+.portfolio__name {
+  margin-bottom: 8px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: var(--navy);
+}
+
+.portfolio__cat {
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--slate);
+}
+
+/* ---------------- Tablet ---------------- */
+@media (min-width: 768px) {
+  .portfolio__list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 24px;
+    row-gap: 72px;
+  }
+
+  .portfolio__item {
+    width: calc((100% - 24px) / 2);
+    max-width: none;
+  }
+}
+
+/* ---------------- Desktop ---------------- */
+@media (min-width: 1158px) {
+  .portfolio__list {
+    row-gap: 48px;
+  }
+
+  .portfolio__item {
+    width: calc((100% - 2 * 24px) / 3);
+  }
+}

@@ -1,0 +1,73 @@
+/* ============================================================= */
+/* HERO                                                          */
+/* ============================================================= */
+
+.hero {
+  max-width: 1440px;
+  margin: 0 auto;
+  background-image: linear-gradient(var(--hero-overlay), var(--hero-overlay)),
+    url("../images/hero/bg-mobile.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.hero__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 72px;
+  padding-bottom: 72px;
+  text-align: center;
+}
+
+.hero__title {
+  max-width: 320px;
+  margin-bottom: 48px;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  color: var(--white);
+}
+
+.hero__btn {
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------------- Tablet & up ---------------- */
+@media (min-width: 768px) {
+  .hero {
+    background-image: linear-gradient(var(--hero-overlay), var(--hero-overlay)),
+      url("../images/hero/bg-tablet.png");
+  }
+
+  .hero__container {
+    padding-top: 112px;
+    padding-bottom: 112px;
+  }
+
+  .hero__title {
+    max-width: 496px;
+    margin-bottom: 36px;
+    font-size: 56px;
+    line-height: 1.07;
+  }
+}
+
+/* ---------------- Desktop ---------------- */
+@media (min-width: 1158px) {
+  .hero {
+    background-image: linear-gradient(var(--hero-overlay), var(--hero-overlay)),
+      url("../images/hero/bg-desk.png");
+  }
+
+  .hero__container {
+    padding-top: 188px;
+    padding-bottom: 188px;
+  }
+
+  .hero__title {
+    margin-bottom: 48px;
+  }
+}

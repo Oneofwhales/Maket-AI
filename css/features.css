@@ -1,0 +1,89 @@
+/* ============================================================= */
+/* FEATURES                                                      */
+/* ============================================================= */
+
+.features__list {
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+}
+
+/* Icon box only appears on desktop (matches the mockups) */
+.features__icon-box {
+  display: none;
+}
+
+.features__title {
+  margin-bottom: 8px;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: var(--navy);
+}
+
+.features__text {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--slate);
+}
+
+/* ---------------- Tablet ---------------- */
+@media (min-width: 768px) {
+  .features__list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 24px;
+    row-gap: 72px;
+  }
+
+  .features__item {
+    width: calc((100% - 24px) / 2);
+  }
+
+  .features__title {
+    text-align: left;
+  }
+}
+
+/* ---------------- Desktop ---------------- */
+@media (min-width: 1158px) {
+  .features__list {
+    flex-wrap: nowrap;
+    column-gap: 24px;
+  }
+
+  .features__item {
+    width: calc((100% - 3 * 24px) / 4);
+  }
+
+  .features__icon-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 112px;
+    margin-bottom: 8px;
+    background-color: var(--cloud);
+    border: 1px solid var(--cornflower);
+    border-radius: 4px;
+  }
+
+  .features__icon {
+    display: block;
+    width: 64px;
+    height: 64px;
+  }
+
+  .features__title {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  .features__text {
+    font-weight: 400;
+  }
+}
